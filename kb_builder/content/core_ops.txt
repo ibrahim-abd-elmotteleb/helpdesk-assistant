@@ -1,0 +1,266 @@
+@@ DRV-0501 | A driver's day from start to finish | guide | all | 2026-09-01 | 3
+%system RouteMate
+%old 11 questions => 7 questions
+1. Arrive at the station at your planned time and clock in with your badge.
+2. Do the daily vehicle check in RouteMate: 11 questions and 4 photos.
+3. Download your route. It is normally ready by 07:30.
+4. Load the parcels in route order: last stop first.
+5. Scan every parcel into the vehicle. Tell the dispatcher about missing ones.
+6. Deliver, and record each stop at the door, not later.
+7. Return undelivered parcels to the station and scan them in.
+8. Deposit cash.
+9. Connect to Wi-Fi until no changes are waiting, then clock out.
+Take a break of at least 30 minutes after 4.5 hours of driving. The daily driving limit is 9 hours.
+@@ DRV-0502 | Customer is not at home | procedure | all | 2026-08-12 | 4
+%system RouteMate
+%old three delivery attempts => two delivery attempts
+%old wait 5 minutes => wait 10 minutes
+We make up to three delivery attempts on different days.
+1. Ring the bell and call the customer from RouteMate.
+2. If there is no answer, wait 5 minutes and call again.
+3. Take a photo of the entrance.
+4. Choose Not at home. The customer gets a message to choose a new time.
+## Neighbour or guard
+You may leave the parcel with a neighbour or guard only if the customer agrees in the app or on a recorded call. Never do this for cash orders, signature orders or medicine.
+## After the last attempt
+The parcel waits at the station for 5 days, then returns to the merchant.
+@@ DRV-0503 | Customer refuses the parcel | procedure | all | 2026-06-15 | 2
+%system RouteMate
+1. Stay polite and ask for the reason.
+2. Choose Refused and select the reason in RouteMate.
+3. Keep the parcel closed and return it to the station.
+## The customer wants to open it first
+Look at the order. If it says Open before payment, the customer may open it in front of you. If it does not, the parcel stays closed until it is paid.
+## The customer wants only some items
+Part delivery is possible only when the order says Partial allowed. Choose the items they keep, and the app calculates the new amount.
+@@ DRV-0504 | Traffic accident: what to do | procedure | all | 2026-10-10 | 4
+%system FleetCare
+**People first, parcels last.**
+1. Stop, turn on the hazard lights and check yourself.
+2. If anyone is hurt, call the emergency services.
+| Country | Ambulance | Police |
+|---|---|---|
+| Egypt | 123 | 122 |
+| Saudi Arabia | 997 | 999 |
+| UAE | 998 | 999 |
+| Jordan | 911 | 911 |
+3. Do not move an injured person unless there is danger.
+4. Call the Fleet line 1650, open day and night.
+5. Take photos of the vehicles, plates, road and damage.
+6. Do not admit fault, and do not agree on money.
+7. Wait for the police if anyone is hurt or a driver leaves.
+8. Send the accident report in FleetCare in the same shift.
+Your supervisor calls you the same day. You can speak to a counsellor free of charge.
+@@ DRV-0505 | Threat, robbery or feeling unsafe | procedure | all | 2026-05-31 | 2
+Your safety is more important than money or parcels.
+1. Give what they ask for. Do not fight and do not follow them.
+2. Go to a safe, bright place with people.
+3. Call the police, then the Safety line 1999.
+4. Write down what you remember.
+You will never pay for stolen cash or parcels when you report a robbery at once. You may leave any address where you feel unsafe: choose Unsafe address, and nobody will count it against you.
+@@ DRV-0506 | Dogs, heat and heavy parcels | guide | all | 2026-05-18 | 2
+## Dogs
+Do not enter if a dog is loose. Call the customer and ask them to come out.
+## Heat
+Drink water every 20 minutes. From 15 June to 15 September, outdoor loading stops from 12:00 to 15:00. Feeling dizzy or not sweating is an emergency: sit in the shade and call for help.
+## Heavy parcels
+Above 25 kg, use a trolley. Above 40 kg, two people are needed. If the second person is missing, call dispatch and do not lift it alone.
+@@ DRV-0507 | Clothes, vehicle and behaviour | policy | all | 2026-02-25 | 2
+- Wear the clean uniform, closed shoes and your badge.
+- Do not smoke in the vehicle or at the customer's door.
+- No passengers.
+- Phone only in the holder. Calls only when parked.
+- Never contact a customer privately with a number from an order.
+You receive 3 shirts, 2 trousers and 1 jacket each year. Ask the station for another size within 14 days.
+@@ DRV-0508 | Driver pay, bonus and tips | faq | all | 2026-07-01 | 3
+%old 95% => 97%
+%old 12% => 8%
+**How is the bonus calculated?** You receive a monthly bonus of 12% of basic salary when at least 95% of your parcels are delivered or correctly recorded, and you have no safety violation.
+**Do refused parcels count against me?** No, if you chose the right reason and took the photo.
+**Can I keep tips?** Yes. Never ask for one, and keep it separate from the company's cash.
+**When do I see the bonus?** On the payslip of the next month.
+**I think it is wrong.** Tell your supervisor within 30 days, with the date and route number.
+@@ DRV-0509 | Delivering medicine and cold parcels | procedure | all | 2026-09-22 | 2
+%system StockLine
+1. Take these parcels last from the cold room, and only in a cold van or an approved cool box.
+2. Check the temperature indicator. It must be green.
+3. Deliver them first.
+4. Ask for the ID of the receiver. A child cannot receive medicine.
+5. If the indicator is red or an FC-31 alarm appeared, do not deliver.
+6. Never leave medicine with a neighbour or guard.
+The allowed temperature is 2 to 8 °C.
+@@ DRV-0510 | Daily vehicle check: what must be safe | form | all | 2026-09-01 | 2
+%system FleetCare
+| Check | Do not drive if |
+|---|---|
+| Brakes | Soft, noisy or slow |
+| Tyres | A cut, a bulge or less than 1.6 mm |
+| Lights and indicators | Any front or brake light is off |
+| Mirrors and windscreen | Broken in the driver's view |
+| Seat belt | Damaged or does not lock |
+| Doors | One does not close |
+| Oil and water lights | A red light stays on |
+| Fire extinguisher | Missing or out of date |
+| First-aid box | Missing: report it, you may drive |
+| Yellow vest and triangle | Missing |
+| Papers | Vehicle licence missing |
+Choose Unsafe in RouteMate if you must not drive. You are paid while you wait.
+@@ WH-0601 | Receive goods from a merchant | procedure | all | 2026-04-22 | 3
+%system StockLine
+1. Compare the delivery number with the plan for the day.
+2. Count the pallets with the driver and sign only for what you see.
+3. Take photos of damage before you unload.
+4. Scan each box. Unknown items go to quarantine (SL-E10).
+5. Check the expiry date: food needs at least 90 days and medicine 180 days.
+6. Put stock away within 24 hours.
+A delivery without a booking can wait up to 3 hours. Do not refuse it before you have asked the merchant desk.
+@@ WH-0602 | Pick and pack an order | guide | all | 2026-06-09 | 2
+%system StockLine
+1. Take the next list. Do not choose easy ones.
+2. Scan the bin, then the item. Check the picture.
+3. At the desk, choose the box size StockLine shows.
+4. Fill the empty space so that nothing moves.
+5. Put the label on the largest flat side. Do not cover the barcode with tape.
+## Goals
+| Task | Per hour |
+|---|---|
+| Picking small items | 90 |
+| Picking large items | 35 |
+| Packing | 40 boxes |
+Quality is more important than speed. The goal is fewer than 3 mistakes in 1,000 orders.
+@@ WH-0603 | Pack fragile goods, liquids and batteries | guide | all | 2026-07-16 | 2
+| Goods | Packing | Label |
+|---|---|---|
+| Glass | 5 cm of protection on each side, double box | Fragile |
+| Liquids | Closed bag, then box, upright | This way up |
+| Perfume | At most 1 litre in each parcel, road only | Flammable |
+| Lithium batteries | Inside the device or its own box, at most 2 loose batteries | Battery mark |
+| Medicine | Cool box with indicator | Keep cold |
+Damaged or swollen batteries must never be shipped. Put them in the metal sand box outside and call the shift lead.
+@@ WH-0604 | Forklift rules | policy | all | 2026-03-03 | 3
+%old 8 km/h => 12 km/h
+- Only certified people with their own badge may drive a forklift.
+- The speed limit is 8 km/h inside and 12 km/h outside.
+- Wear the seat belt.
+- Nobody may stand on or under the forks.
+- Park with the forks on the ground and take the key.
+- Keep 3 metres away from people. Stop if they do not see you.
+Certificates last 2 years. Book the renewal course 6 weeks before the end. Any crash, even with a shelf, must be reported at once, because the shelf may fall later.
+@@ WH-0605 | Fire, smoke or gas in a warehouse | procedure | all | 2026-08-30 | 3
+1. Press the nearest red button.
+2. Leave by the nearest green exit. Do not use lifts and do not take your things.
+3. Go to the assembly point of your site. It is on the site page.
+4. Tell the shift lead that you are out.
+5. Do not return until the safety officer says so.
+Use a fire extinguisher only for a small fire, with a free exit behind you, and only if you were trained.
+Safety line: 1999. Fire drills happen every 6 months.
+@@ WH-0606 | Stock counts | procedure | warehouse | 2026-05-12 | 2
+%system StockLine
+| Class | Items | Count |
+|---|---|---|
+| A | High value, above 3,000 EGP | Every week |
+| B | Fast-moving | Every month |
+| C | All others | Twice a year |
+Counts are blind: StockLine does not show the expected number. A second person counts when the difference is more than 10 items or 5,000 EGP. The Inventory team corrects stock. Nobody else may change it.
+@@ WH-0607 | Repair and replacement of scanners | procedure | warehouse | 2026-10-01 | 2
+%system StockLine
+1. Try the steps for SL-E33, SL-E34 or SL-E40 first.
+2. Put a red tag on the scanner with the date and problem.
+3. Take a spare from the cabinet and write both numbers in the book.
+4. The site IT desk collects red-tag scanners at 10:00 and 18:00.
+Repair takes about 7 working days. Each hub keeps 5% spare scanners. When fewer than 3 are left, the shift lead calls 1500.
+@@ WH-0608 | Shift times, breaks and handover | policy | all | 2026-02-10 | 2
+| Shift | Time | Break |
+|---|---|---|
+| Morning | 06:00 to 14:00 | 45 minutes |
+| Afternoon | 14:00 to 22:00 | 45 minutes |
+| Night | 22:00 to 06:00 | 60 minutes |
+Come 10 minutes before the start for the handover. Swapping a shift needs both people and the shift lead to agree in PeopleDesk at least 24 hours before. There must be 11 hours of rest between two shifts.
+@@ WH-0609 | Returns: check and sort | procedure | all | 2026-08-05 | 3
+%system StockLine
+| Condition | Grade | Where |
+|---|---|---|
+| Closed and like new | A | Back to stock |
+| Opened, complete | B | Merchant decides |
+| Damaged or incomplete | C | Photos, then merchant desk |
+| Unsafe or leaking | D | Hazard area |
+Check each return within 2 working days. Take 3 photos for grades B, C and D. The merchant, not Nilway, decides about the customer's refund.
+@@ WH-0610 | Injury at work | procedure | all | 2026-09-12 | 2
+1. Stop the work and make the place safe.
+2. Call a first aider. Their names are next to every first-aid box.
+3. For a serious injury call the emergency services, then 1999.
+4. Tell the shift lead at once, also for small injuries.
+5. The shift lead sends the injury report within 24 hours.
+The company pays for the treatment of a work injury. Do not use your own insurance card. Near misses should be reported too: they help us prevent the next accident.
+@@ OPS-0701 | Delivery services and prices for the public | guide | all | 2026-07-01 | 4
+%old | Same-day | Before 13:00 | 21:00 the same day | 95 EGP | => | Same-day | Before 14:00 | 22:00 the same day | 80 EGP |
+%old | Standard | Before 16:00 | 2 to 3 working days | 55 EGP | => | Standard | Before 16:00 | 2 to 3 working days | 45 EGP |
+Prices are for Egypt, up to 5 kg.
+| Service | Order time | Delivery | Price |
+|---|---|---|---|
+| Same-day | Before 13:00 | 21:00 the same day | 95 EGP |
+| Next-day | Before 18:00 | The next working day | 70 EGP |
+| Standard | Before 16:00 | 2 to 3 working days | 55 EGP |
+| Between countries | Before 12:00 | 5 to 9 working days | From 480 EGP |
+Same-day works only in Greater Cairo, Riyadh, Dubai and Amman. Each extra kilogram costs 8 EGP. Merchants may have other prices in their contract.
+@@ OPS-0702 | Forbidden and limited goods | policy | all | 2026-09-05 | 5
+%old Perfume, at most 1 litre => Perfume is forbidden
+## Forbidden
+Weapons, drugs, cash, live animals, false brands, fireworks, medicine without a licence, human remains.
+## Limited
+| Goods | Condition |
+|---|---|
+| Lithium batteries | In the device or its box, road only |
+| Perfume, at most 1 litre | Road only, flammable label |
+| Medicine | Licensed merchant, cold chain if needed |
+| Gold and jewellery | At most 20,000 EGP in one parcel, signature |
+| Food | At least 90 days before expiry |
+If you find a forbidden item, do not open the parcel further. Put it aside and call Merchant Risk. For weapons or drugs, call 1999 first.
+@@ OPS-0703 | Lost or late parcel: search steps | procedure | all | 2026-08-25 | 2
+%system NileTrack
+1. Check the last scan and its site.
+2. Ask that site to search the area: 4 hours for same-day, 1 working day for others.
+3. Check the red cage for duplicate labels (NT-4102).
+4. Call the last driver.
+5. After 3 working days without a scan, mark the parcel as Lost.
+The merchant's payment for a lost parcel is in the claims guide. Do not promise the customer an amount.
+@@ OPS-0704 | Peak season plan: White Friday and Ramadan | guide | all | 2026-10-20 | 2
+| Period | Extra volume | Rule |
+|---|---|---|
+| White Friday, 20 to 30 November | +140% | No annual leave for hub and driver teams |
+| Two weeks before Eid | +80% | Leave limited to 5% of each team |
+| Ramadan | +35% | Delivery until 01:00 |
+Same-day orders may close at 11:00 on the busiest days. Extra drivers are booked 8 weeks before. System changes stop from 15 November to 2 December.
+@@ OPS-0705 | Dispatch: move stops between drivers | procedure | all | 2026-03-19 | 1
+%system NileTrack
+1. Open the route and choose the stops.
+2. Press Move and choose a driver who is near and below 9 driving hours.
+3. Call both drivers. The app message alone is not enough.
+4. The first driver hands over the parcels, and the second one scans them.
+Cash orders can be moved only before the driver has collected money. Cold parcels move only to another cold van.
+@@ FLT-0801 | Fuel cards and electric charging | policy | fleet,drivers | 2026-06-30 | 3
+%system FleetCare
+%old 60 litres => 80 litres
+- One card belongs to one vehicle, not to a person.
+- The daily limit is 60 litres for vans and 12 litres for motorcycles.
+- Type the correct kilometres every time.
+- Buy only fuel. No food, washing or oil.
+- Keep the receipt until the end of the month.
+Electric vans charge at the station at night. They should leave with at least 60%. Using the card for a private car is a reason for dismissal.
+@@ FLT-0802 | Vehicle damage: who pays | policy | all | 2026-04-16 | 2
+%system FleetCare
+| Situation | Driver pays |
+|---|---|
+| Not at fault | Nothing |
+| First accident at fault in 12 months | Nothing |
+| Second accident at fault in 12 months | Up to 1,500 EGP or the same value |
+| Not reported in the same shift | Up to 3,000 EGP or the same value |
+| Alcohol, drugs, phone in the hand | Discipline case |
+A committee of three people decides. The driver can object within 10 days. Money is never taken from the salary without a written decision.
+@@ FLT-0803 | Replacement and rental vehicles | procedure | fleet | 2026-05-27 | 1
+%system FleetCare
+1. Check spares at the station, then at stations within 25 km.
+2. If there is none, call the rental partner from the list in FleetCare.
+3. The limit is 7 days or 9,000 EGP. More needs the Fleet Manager.
+4. Take 8 photos before use and after.
+5. Add the vehicle to insurance before anyone drives it.

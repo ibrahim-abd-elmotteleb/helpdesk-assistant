@@ -1,0 +1,290 @@
+@@ HR-0101 | Your first week at Nilway | guide | all | 2026-09-03 | 3
+| Day | What happens |
+|---|---|
+| 1 | Badge, laptop or phone, safety talk |
+| 2 | Accounts, Authenticator, email |
+| 3 | A half day in a hub, for everyone |
+| 4 | Work with your buddy |
+| 5 | Talk with your manager about the first 90 days |
+Bring your ID, bank letter, certificates and two photos. Finish the courses Security basics, Data protection and Code of conduct within 14 days. Your account starts at 08:00 on day 1 (see PD-205).
+@@ HR-0102 | Working from home | policy | all | 2026-05-11 | 5
+%old up to 2 days a week => up to 3 days a week
+%old Sunday or Monday => any day
+Office employees may work from home up to 2 days a week after the probation period, if the manager agrees.
+## Rules
+- Plan the days in PeopleDesk by Thursday of the week before.
+- Be available from 10:00 to 15:00.
+- The whole team meets in the office on Sunday or Monday in Egypt and Jordan, and on Monday in the UAE and Saudi Arabia.
+- Use the VPN and a company laptop.
+## Not possible
+Warehouse, driver, reception and most call centre jobs. Customer service has its own trial plan.
+## From another country
+At most 10 working days a year, with approval from HR and IT Security before you travel.
+@@ HR-0103 | Code of conduct | policy | all | 2026-01-05 | 6
+%old 500 EGP => 1,000 EGP
+We are honest, safe and respectful.
+- Treat everyone with respect. No insults, threats or discrimination.
+- No bribes. You may accept a small gift up to 500 EGP or the same value, and you must tell your manager.
+- Tell HR if a relative works for a merchant or supplier you decide about.
+- Do not work for another delivery company.
+- Do not speak for Nilway on social media.
+Breaking these rules can lead to a warning or dismissal. You can ask Compliance for advice at any time.
+@@ HR-0104 | Report harassment or unfair treatment | procedure | all | 2026-08-18 | 3
+You can speak to someone today. You do not need proof.
+1. Talk to your HR partner, any manager you trust, or the Speak Up line 1777. The line is run by an outside company, and you do not need to give your name.
+2. A trained person contacts you within 2 working days.
+3. You agree together on how to stay safe during the investigation.
+4. The investigation normally takes up to 30 days.
+Punishing someone for a report is forbidden. If you are in danger now, call the police and then 1999.
+@@ HR-0105 | Performance review and salary change | guide | all | 2026-10-12 | 2
+| Month | Step |
+|---|---|
+| January | Goals for the year |
+| July | Half-year talk |
+| November | You write your own review |
+| December | Manager's review and team comparison |
+| March | New salary and bonus start |
+Results have four levels: Learning, Good, Strong, Outstanding. Someone who joined after 1 October is reviewed the next year. If you disagree, write to HR within 15 days.
+@@ HR-0106 | Salary bands 2026 for Egypt | table | hr-compensation | 2026-03-01 | 2
+Strictly confidential. For the Compensation team. Monthly gross salary in EGP.
+| Grade | Example job | Lowest | Middle | Highest |
+|---|---|---|---|---|
+| G1 | Warehouse worker | 9,000 | 10,500 | 12,000 |
+| G2 | Driver, call agent | 11,000 | 13,500 | 16,000 |
+| G3 | Shift lead | 16,000 | 20,000 | 24,000 |
+| G4 | Specialist | 24,000 | 32,000 | 40,000 |
+| G5 | Manager | 42,000 | 56,000 | 70,000 |
+| G6 | Head of department | 75,000 | 98,000 | 121,000 |
+New employees start between the lowest and the middle. An offer above the middle needs the Head of Compensation.
+@@ HR-0107 | Planned team changes in Customer Service 2027 | memo | hr-compensation,executives | 2026-11-30 | 1
+Strictly confidential until 1 February 2027.
+The chat teams in Dokki and Amman will become one team led from Amman. 34 jobs change. 21 people will be offered another job in Dokki, and 13 may take an exit package of 3 months' salary. Managers will be informed on 25 January and employees on 1 February. Do not answer questions about this before that date. Send them to the Head of HR.
+@@ HR-0108 | Recommend a friend for a job | faq | all | 2026-04-04 | 2
+%old 3,000 EGP => 2,000 EGP
+**How much do I get?** 3,000 EGP for drivers and warehouse workers, 6,000 EGP for office jobs, 10,000 EGP for developers. Other countries pay the same value.
+**When?** Half after the person's first month, half after the probation period.
+**Who cannot take part?** HR recruiters, and the manager who hires.
+**How?** PeopleDesk, then Jobs, then Recommend. The friend must not have applied in the last 6 months.
+@@ HR-0109 | Training and paid courses | policy | all | 2026-02-20 | 2
+Each employee has a yearly budget of 8,000 EGP or the same value for courses that help their work.
+1. Choose a course and talk to your manager.
+2. Send the request in PeopleDesk at least 3 weeks before.
+3. After approval, HR books and pays. Do not pay yourself.
+For a course above 25,000 EGP you sign an agreement to stay 12 months. If you leave earlier, you pay back a part. English courses are free for everyone, on Tuesday evenings.
+@@ HR-0110 | Leaving the company | guide | all | 2026-07-22 | 2
+1. Give your manager a written letter. The notice period is in your country's page about end of service.
+2. HR confirms your last day within 3 working days.
+3. Hand over your work and files.
+4. Return the laptop, phone, badge, uniform and card reader on the last day.
+5. Talk with HR about your experience, if you like.
+The final payment comes within 14 days after the last day. Your accounts close at 18:00 on that day. Save private files before.
+@@ HR-0111 | Discipline steps | procedure | managers | 2026-06-03 | 3
+For managers. Speak to HR before every step.
+| Step | When | Stays in the file |
+|---|---|---|
+| Talk | First small problem | 3 months |
+| Written warning | Repeated problem | 6 months |
+| Final warning | Serious problem | 12 months |
+| Dismissal | Theft, violence, or after a final warning | Always |
+The employee must hear the reason, and may bring a colleague. Do not decide on the same day. Never discuss a case in a group chat.
+@@ HR-0112 | Mental health and personal support | guide | all | 2026-10-10 | 1
+You can talk to a counsellor free of charge, 6 times a year, in Arabic, English or Urdu. Call 1760, day or night. The company does not learn who calls.
+You can use it for stress, family problems, debt, or after an accident. If you are thinking about hurting yourself, call 1760 or your local emergency number now, or tell someone near you. You will not lose your job because you ask for help.
+@@ FIN-0901 | Expense claims | policy | all | 2026-05-02 | 4
+%system PeopleDesk
+%old within 30 days => within 60 days
+%old 400 EGP => 250 EGP
+Send your claim in PeopleDesk within 30 days of the cost.
+| Cost | Limit |
+|---|---|
+| Meals while travelling | 400 EGP a day |
+| Taxi | Only when public transport is not possible |
+| Private car | 6 EGP for each kilometre |
+| Meals with guests | 600 EGP a person, manager's approval first |
+Other countries use the amounts in their own table in PeopleDesk.
+## Not paid
+Fines, alcohol, minibar, flight upgrades, and anything without a receipt.
+## Payment
+Claims approved by the 20th are paid with that month's salary. Later claims are paid the next month.
+@@ FIN-0902 | Cash on delivery: limits and deposits | policy | all | 2026-08-01 | 4
+%system CashPoint
+%old | Egypt | 15,000 EGP | 21:00 | => | Egypt | 10,000 EGP | 20:00 |
+| Country | A driver may carry | Deposit before |
+|---|---|---|
+| Egypt | 15,000 EGP | 21:00 |
+| Saudi Arabia | 4,000 SAR | 22:00 |
+| UAE | 3,500 AED | 22:00 |
+| Jordan | 600 JOD | 20:00 |
+- Count the money in front of the customer.
+- Accept only local currency.
+- Do not keep company cash at home. If you cannot deposit it, call 1850.
+- Never lend or exchange company cash.
+Holding cash overnight without permission leads to a written warning.
+@@ FIN-0903 | Differences in cash | procedure | drivers,finance | 2026-08-01 | 3
+%system CashPoint
+| Difference | What happens |
+|---|---|
+| Up to 50 EGP | Recorded, nothing to pay |
+| 51 to 500 EGP | Talk with the supervisor, payable if it happens 3 times in a month |
+| Above 500 EGP | Investigation within 3 working days |
+Sign the difference form on the same day. Signing means you have seen the difference, not that you are guilty. Too much money is recorded in the same way. If you were robbed, use the robbery procedure instead.
+@@ FIN-0904 | Buy something for the company | procedure | all | 2026-03-24 | 3
+%old 10,000 EGP => 5,000 EGP
+| Amount | You need |
+|---|---|
+| Up to 10,000 EGP | Manager's approval |
+| 10,001 to 100,000 EGP | 3 offers and the head of department |
+| Above 100,000 EGP | A tender by Procurement and the Finance Director |
+1. Search the catalogue in PeopleDesk, then Purchases.
+2. If it is not there, send a request with the offers.
+3. Wait for the order number before you agree with the supplier.
+Splitting one purchase into smaller ones to avoid approval is not allowed. An invoice without an order number is not paid.
+@@ FIN-0905 | Business travel | policy | all | 2026-06-18 | 3
+1. Your manager approves the trip in PeopleDesk.
+2. Book flights and hotels only with the travel desk: travel@nilway.example.
+3. Book at least 14 days before.
+| Item | Rule |
+|---|---|
+| Flight | Economy. Business only above 8 hours, for heads of department |
+| Hotel | Up to 3,500 EGP, 600 SAR, 650 AED or 90 JOD a night |
+| Train in Egypt | First class |
+You may ask for money in advance: up to 70% of the planned cost. Travel insurance is included when the travel desk books. Do not forget the Travel access request for the VPN.
+@@ FIN-0906 | Supplier invoices and payment dates | guide | finance | 2026-02-27 | 2
+- Invoices go to invoices@nilway.example as a PDF, one invoice in each file.
+- They need our order number, the tax number and the bank account.
+- Normal payment is 45 days after the invoice date. Small suppliers get 15 days.
+- Payments are made every Tuesday.
+## Changed bank account
+Never accept a new account by email only. Call the supplier on the number we already have. A second person checks it. This is the most common fraud against Finance teams.
+@@ FIN-0907 | Month-end closing calendar | table | finance | 2026-01-08 | 2
+| Working day | Task | Owner |
+|---|---|---|
+| -2 | Last day for purchase receipts | Procurement |
+| 1 | Cash and card payments matched | Cash Operations |
+| 2 | Merchant payouts closed | Payouts |
+| 3 | Salaries and expenses booked | Payroll |
+| 4 | Checks between countries | Group Accounting |
+| 5 | Report to directors | Finance Director |
+The books are locked on day 5 at 16:00. Later changes need the Group Accounting lead.
+@@ CS-1001 | Greeting, tone and closing a call | guide | all | 2026-03-09 | 3
+1. Say "Nilway Express, this is" and your first name.
+2. Ask for the order number, then check the name and district.
+3. Repeat the problem in your own words.
+4. Say what you will do and when.
+5. Ask if there is anything else.
+Do not say "It is not my job" or "The system does not allow it". Say what you can do. Silence longer than 40 seconds needs a short explanation. With an angry caller, listen first and do not take it personally.
+@@ CS-1002 | Compensation for customers | policy | customer-service | 2026-08-14 | 4
+%system HelloDesk
+%old | 1 to 2 days late | Apology only | => | 1 to 2 days late | 30 EGP voucher |
+%old 150 EGP => 100 EGP
+| Case | What you may give |
+|---|---|
+| 1 to 2 days late | Apology only |
+| 3 days late or more | 50 EGP voucher |
+| Same-day order arrived the next day | Delivery price back |
+| Rude behaviour, confirmed | 100 EGP voucher |
+| Damaged or lost | No voucher. Open a claim |
+An agent may give up to 150 EGP for one customer in a month. The floor lead may give up to 500 EGP. Other countries use the same value. Never offer money by transfer.
+@@ CS-1003 | Claims for damaged or lost parcels | procedure | all | 2026-09-19 | 3
+%old within 7 days => within 14 days
+1. The claim must arrive within 7 days after delivery, or 30 days after pickup for a lost parcel.
+2. Ask for photos of the item, the inside and the outside of the box.
+3. Open a claim in HelloDesk and add the merchant.
+4. The Claims team answers within 5 working days.
+Without insurance, we pay the item's value up to 1,000 EGP. With insurance, we pay up to the declared value. We pay the merchant, and the merchant pays the customer.
+@@ CS-1004 | Change an address or delivery time | guide | all | 2026-05-23 | 2
+%system NileTrack
+| Status | What is possible |
+|---|---|
+| Confirmed | Everything |
+| At the hub | Address in the same city, new time |
+| Out for delivery | Only a small change within 1 km. Ask dispatch |
+| Delivered | Nothing |
+Check the customer's identity first: order number, name and the last 4 digits of the phone. For orders above 5,000 EGP, the change must be confirmed by a code sent to the customer's phone. An address in another city costs 40 EGP.
+@@ CS-1005 | Customer says the driver behaved badly | procedure | customer-service | 2026-07-09 | 2
+%system HelloDesk
+1. Thank the customer and say sorry for the experience.
+2. Write their words, not your opinion.
+3. Open a ticket for the station supervisor.
+4. For threats, touching or money requests, press Urgent and tell the floor lead now.
+The supervisor speaks to both sides within 2 working days. Never give the driver's full name or number to the customer. Never tell the driver who complained.
+@@ CS-1006 | Trial plan: customer service from home | memo | customer-service | 2026-09-25 | 1
+From 1 October 2026 to 31 March 2027, 60 agents in Dokki and Amman may work from home 3 days a week.
+You need: 6 months in the job, a quiet room, 20 Mbps internet and a cable connection. Payment calls stay in the office. If the internet fails for more than 15 minutes, call the floor lead and come to the office or take unpaid time.
+@@ MER-1101 | Open a new merchant account | procedure | merchant-services | 2026-06-26 | 3
+%system MerchantHub
+1. Collect the commercial register, tax card, owner's ID and bank letter.
+2. Check the products with the forbidden goods list.
+3. Create the account and choose the price group.
+4. Merchant Risk checks it within 2 working days.
+5. Book the first pickup and call the shop after 3 days.
+| Orders in a month | Price group |
+|---|---|
+| Up to 300 | Start |
+| 301 to 3,000 | Grow |
+| Above 3,000 | Contract with an account manager |
+@@ MER-1102 | Merchant discounts and approval limits | policy | sales-managers | 2026-04-27 | 2
+Confidential.
+| Discount | Who approves |
+|---|---|
+| Up to 5% | Sales executive |
+| 6 to 12% | Sales manager |
+| 13 to 20% | Commercial Director |
+| Above 20% | Not allowed |
+The margin must stay above 9%. A discount lasts 6 months and then ends, unless the volume goal is reached. Do not tell one merchant what another merchant pays.
+@@ MER-1103 | Payouts to merchants | guide | all | 2026-08-08 | 3
+%system MerchantHub
+%old every Sunday and Wednesday => every Sunday
+We pay the money collected from customers every Sunday and Wednesday, for orders delivered at least 2 days before. Our price is taken off first.
+- The smallest payout is 500 EGP. Smaller amounts wait for the next one.
+- A bank transfer takes 1 working day.
+- After a change of bank account, the first payout waits 3 working days.
+- An open claim holds only the value of that order.
+@@ MER-1104 | Answers for merchants about returns | faq | all | 2026-05-29 | 2
+%system MerchantHub
+**What does a return cost?** 60% of the delivery price in the Start group, 40% in Grow.
+**How long does it take?** 5 to 7 working days after the customer hands it over.
+**Who decides about the refund?** The shop.
+**The returned item is damaged.** Look at the photos in MerchantHub. Open a claim within 5 days.
+**Can we have a longer return time?** Yes: 14 days is normal, 30 days on request.
+@@ LEG-1201 | Contracts: who may sign | policy | all | 2026-03-16 | 2
+Only the people in this table may sign for Nilway.
+| Value | Signature |
+|---|---|
+| Up to 100,000 EGP | Head of department |
+| Up to 1,000,000 EGP | Country Director |
+| Above 1,000,000 EGP | Country Director and Finance Director |
+Every contract goes to legal@nilway.example first. A normal check takes 5 working days. An email saying "we agree" can also be a contract, so be careful.
+@@ LEG-1202 | Police or a court asks for information | procedure | all | 2026-01-29 | 1
+1. Be polite. Ask for the person's name, office and a written request.
+2. Do not give any information or parcel yourself.
+3. Call Legal on 1720. After 18:00 call 1999.
+4. Write down the time and what was asked.
+If an officer takes a parcel anyway, do not stop them. Ask for a receipt and take a photo of it.
+@@ LEG-1203 | How long we keep records | table | all | 2026-06-11 | 2
+%old | Call recordings | 180 days | => | Call recordings | 365 days |
+| Record | Kept for |
+|---|---|
+| Orders and delivery proof | 3 years |
+| Call recordings | 180 days |
+| Camera video | 45 days |
+| Employee files | 5 years after leaving |
+| Job applications | 12 months |
+| Invoices | 7 years |
+Do not delete anything that Legal has put on hold, even if the time is over.
+@@ LEG-1204 | Draft: buying a delivery company in Morocco | memo | executives | 2026-11-18 | 1
+Strictly confidential. Project name: Atlas.
+The directors are studying a company with 900 employees and 11 sites. The planned price is between 14 and 17 million US dollars. The decision is planned for March 2027. Nobody outside the project list may know. Do not write the company's name in email.
+@@ FAC-1301 | Office services: parking, lockers and food | faq | all | 2026-04-11 | 2
+**Can I park?** Dokki has 60 places. They are given each month by a draw in PeopleDesk. People with a disability get a fixed place.
+**Is there food?** Hubs have a canteen. A meal costs 35 EGP. During Ramadan it opens at sunset.
+**Where can I pray?** Every office and hub has rooms for men and women. See the site page.
+**I need a locker.** Ask reception. Bring your own lock.
+**The air conditioning is too cold.** Send a ticket to Facilities with the room number.
+@@ FAC-1302 | Report a broken door, light, lift or water leak | procedure | all | 2026-07-05 | 2
+| Problem | How | Time |
+|---|---|---|
+| Someone is stuck in a lift, a big leak, a smell of gas | Call 1999 | Now |
+| Door does not lock, no power in a room | Call Facilities 1640 | 4 hours |
+| Light, chair, small leak | Ticket to Facilities | 3 working days |
+Give the building, floor and room. Never repair electricity yourself.

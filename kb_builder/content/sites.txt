@@ -1,0 +1,25 @@
+# code | name | country | kind | area | hours | people | IT desk | assembly point | cash machines | special note
+CAI | Dokki head office | EG | Office | Dokki, Giza | Sun to Thu 08:00 to 18:00 | 780 | Floor 1, 08:00 to 17:00 | Garden behind the building | 0 | Visitors use the north door. The south lift is for goods only.
+OCT | 6th of October hub | EG | Hub | Second Industrial Zone, 6th of October | Open 24 hours | 1,150 | Gate 3, 06:00 to 22:00 | Car park B | 6 | The cold room is in hall 2.
+OBR | Obour hub | EG | Hub | Obour City, near the market road | Open 24 hours | 990 | Hall 1 office, 06:00 to 22:00 | Truck yard west | 5 | High shelves in hall 3 need a level 2 forklift certificate.
+ALX | Alexandria hub | EG | Hub | Borg El Arab | Open 24 hours | 640 | Main office, 08:00 to 20:00 | Main gate | 4 | In winter storms gate 2 closes and trucks use gate 1.
+TAN | Tanta station | EG | Station | Tanta ring road | Daily 06:00 to 23:00 | 310 | Remote only, call 1500 | Front car park | 2 | The nearest cold room is in Obour.
+MAN | Mansoura station | EG | Station | Mansoura, university district | Daily 06:00 to 23:00 | 290 | Tuesday and Thursday 10:00 to 15:00 | Street side fence | 2 | Vans cannot enter the old market from 16:00 to 21:00.
+ASY | Assiut station | EG | Station | Assiut, desert road | Daily 06:00 to 22:00 | 270 | Remote only, call 1500 | Front car park | 1 | Route distances are long. Fill fuel before the shift.
+NSR | Nasr City station | EG | Station | Nasr City, Zone 8 | Daily 06:00 to 24:00 | 420 | 08:00 to 16:00 | School side pavement | 3 | Electric vans: 14 charging points.
+MDI | Maadi station | EG | Station | New Maadi | Daily 06:00 to 24:00 | 360 | 08:00 to 16:00 | Corner opposite the bakery | 3 | Many streets have guards. Take your badge.
+HEL | Heliopolis station | EG | Station | Heliopolis, near the airport road | Daily 06:00 to 24:00 | 340 | 08:00 to 16:00 | Back yard | 2 | Airport deliveries need a permit from the supervisor.
+PSD | Port Said station | EG | Station | Port Said, port district | Daily 07:00 to 22:00 | 210 | Remote only, call 1500 | Front car park | 1 | Parcels that leave the free zone need a customs paper.
+HRG | Hurghada station | EG | Station | Hurghada, El Dahar | Daily 07:00 to 23:00 | 180 | Remote only, call 1500 | Beach road side | 1 | Hotels receive parcels only at the staff entrance.
+RUH | Riyadh regional office | SA | Office | Al Olaya, Riyadh | Sun to Thu 08:00 to 17:00 | 260 | Floor 4, 08:00 to 16:00 | Square in front of the tower | 0 | The building closes at 21:00. Tell security if you stay longer.
+RUW | Riyadh hub | SA | Hub | Al Sulay, Riyadh | Open 24 hours | 820 | Gate 2, 06:00 to 22:00 | Truck yard east | 4 | Local heat rules are stricter than the group's rules. See the site notice.
+JED | Jeddah hub | SA | Hub | Al Khumrah, Jeddah | Open 24 hours | 690 | Hall A, 06:00 to 22:00 | Gate 5 | 3 | Aisles 14 to 18 have weak Wi-Fi until January 2027.
+DMM | Dammam hub | SA | Hub | Second Industrial City, Dammam | Daily 05:00 to 01:00 | 430 | Main office, 08:00 to 18:00 | Staff car park | 2 | Parcels for Bahrain are not accepted.
+DXB | Dubai regional office | AE | Office | Business Bay, Dubai | Mon to Fri 08:30 to 17:30 | 190 | Floor 12, 09:00 to 17:00 | Canal side path | 0 | Parking costs 20 AED a day and can be claimed only by visitors.
+JAF | Jebel Ali hub | AE | Hub | Jebel Ali Free Zone | Open 24 hours | 560 | Hall 1, 06:00 to 22:00 | Assembly point 7 | 3 | You need a free zone pass. Reception orders it 2 days before.
+AUH | Abu Dhabi station | AE | Station | Mussafah, Abu Dhabi | Daily 06:00 to 24:00 | 310 | 09:00 to 16:00 | North fence | 2 | The road toll is paid by the vehicle's tag, not the driver.
+SHJ | Sharjah station | AE | Station | Industrial Area 11, Sharjah | Daily 06:00 to 24:00 | 280 | Remote only, call 1500 | Front car park | 2 | From 16:30 to 19:30 traffic to Dubai is very heavy. Plan returns early.
+AMM | Amman regional office | JO | Office | Abdali, Amman | Sun to Thu 08:30 to 17:00 | 240 | Floor 2, 08:30 to 16:30 | Lower square | 0 | The customer service centre on floor 3 is open until 24:00.
+AMW | Amman hub | JO | Hub | Sahab, Amman | Open 24 hours | 260 | Main office, 07:00 to 19:00 | West gate | 2 | On snow days the hub opens for medicine only.
+ZRQ | Zarqa station | JO | Station | New Zarqa | Daily 07:00 to 22:00 | 110 | Remote only, call 1500 | Street side | 1 | Small station: at most 25 kg for one parcel.
+IRB | Irbid station | JO | Station | Irbid, near the university | Daily 07:00 to 22:00 | 90 | Remote only, call 1500 | Back yard | 1 | Student housing accepts parcels until 20:00.

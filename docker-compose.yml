@@ -1,0 +1,85 @@
+name: helpdesk
+
+x-app: &app
+  build: .
+  image: helpdesk-app
+  restart: unless-stopped
+  environment: &app-env
+    DATABASE_URL: postgresql://helpdesk:${POSTGRES_PASSWORD:?copy .env.example to .env}@postgres:5432/helpdesk
+    REDIS_URL: redis://redis:6379/0
+    QDRANT_URL: http://qdrant:6333
+    SERVICENOW_URL: ${SERVICENOW_URL}
+    SERVICENOW_USERNAME: ${SERVICENOW_USERNAME}
+    SERVICENOW_PASSWORD: ${SERVICENOW_PASSWORD}
+  depends_on:
+    postgres: { condition: service_healthy }
+    redis: { condition: service_healthy }
+    qdrant: { condition: service_started }
+
+# Ports are open to this computer only (127.0.0.1).
+services:
+  api:
+    <<: *app
+    ports: ["127.0.0.1:8100:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8000/health')"]
+      interval: 20s
+      timeout: 15s
+      retries: 5
+      start_period: 60s
+      start_interval: 3s
+
+  worker-tickets:
+    <<: *app
+    command: celery -A helpdesk.worker worker -Q tickets -n tickets@%h --concurrency 2 --loglevel INFO
+
+  worker-documents:
+    <<: *app
+    command: celery -A helpdesk.worker worker -Q documents -n documents@%h --concurrency 1 --loglevel INFO
+
+  fake-servicenow:
+    build: .
+    image: helpdesk-app
+    command: uvicorn fake_servicenow.main:app --host 0.0.0.0 --port 8000
+    environment:
+      FAKE_USERNAME: helpdesk.app
+      FAKE_PASSWORD: local-only
+    ports: ["127.0.0.1:8101:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8000/')"]
+      interval: 5s
+      timeout: 15s
+      retries: 12
+
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: helpdesk
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: helpdesk
+    volumes: ["postgres_data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U helpdesk"]
+      interval: 3s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: redis-server --appendonly yes
+    volumes: ["redis_data:/data"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      retries: 20
+
+  qdrant:
+    image: qdrant/qdrant:v1.16.0
+    restart: unless-stopped
+    volumes: ["qdrant_data:/qdrant/storage"]
+
+volumes:
+  postgres_data:
+  redis_data:
+  qdrant_data:

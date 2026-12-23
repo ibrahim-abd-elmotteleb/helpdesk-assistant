@@ -1,0 +1,21 @@
+# role | department | system:level, ... | extra access and who approves | not included
+Driver | Drivers | RouteMate:Driver, FleetCare:Own vehicle, CashPoint:Deposit, PeopleDesk:Employee | Cold deliveries, after the medicine course, by the station supervisor | NileTrack, HelloDesk, VPN
+Station supervisor | Drivers | RouteMate:Team, NileTrack:Station, FleetCare:Station, CashPoint:Station view, PeopleDesk:Manager | Release of route changes after 20:00, by the Operations Manager | Salary details, refunds
+Dispatcher | Operations | NileTrack:Dispatch, RouteMate:Plan, FleetCare:View | Priority capacity (NT-4130), by the Operations Manager | Refunds, CashPoint
+Station cashier | Finance | CashPoint:Cashier, NileTrack:View, PeopleDesk:Employee | Safe code, by Cash Operations after a background check | Refunds, merchant bank details
+Warehouse worker | Warehouse | StockLine:Operator, PeopleDesk:Employee | Forklift screen, after the certificate, by the safety officer | NileTrack, email, VPN
+Shift lead | Warehouse | StockLine:Lead, NileTrack:Hub, PeopleDesk:Manager | Stock count review, by the Inventory team | Stock correction
+Inventory controller | Warehouse | StockLine:Inventory, NileTrack:Hub, Nilway VPN:Standard | Stock correction above 50,000 EGP, by the Hub Manager | Merchant prices
+Site IT technician | IT | IT portal:Agent, Software Centre:Site, StockLine:Devices, Nilway VPN:IT | Administrator account, by the IT Security lead | Production databases
+Service desk agent | IT | IT portal:Agent, SignOn:Reset, Nilway VPN:IT | Unlock for managers' accounts, by the Service Desk lead | Authenticator moves by phone
+Software developer | IT | Code platform:Write, NileTrack:Test copy, Nilway VPN:IT | Production read access for 4 hours, by the system owner | Production write access
+Data analyst | IT | Data platform:Read, NileTrack:Reports, Nilway VPN:Standard | Customer data without masking, by the Data Protection Officer | HelloDesk recordings
+Call centre agent | Customer Service | HelloDesk:Agent, NileTrack:Customer service, PeopleDesk:Employee | Payment calls, after the payment course, by the floor lead | Exports, driver phone numbers
+Floor lead | Customer Service | HelloDesk:Lead, NileTrack:Customer service, PeopleDesk:Manager | Vouchers up to 500 EGP are included | Refunds without Finance
+HR partner | HR | PeopleDesk:HR site, SignOn:New employees, Nilway VPN:Standard | Employee files of another country, by the Head of HR | Salary bands
+Payroll specialist | HR | PeopleDesk:Payroll, Bank portal:Prepare, Nilway VPN:Finance | Release of bank files needs a second person from Finance | Performance reviews
+Accountant | Finance | Accounting system:Post, CashPoint:Reports, Nilway VPN:Finance | Change of supplier bank data, by the Finance lead with a second check | Payroll details
+Merchant support agent | Merchant Services | MerchantHub:Support, NileTrack:Merchant view, HelloDesk:Agent | Unblock of accounts, only Merchant Risk | Discounts
+Sales executive | Merchant Services | MerchantHub:Sales, Nilway VPN:Standard | Discount above 5%, by the sales manager | Payouts
+Fleet coordinator | Fleet | FleetCare:Region, RouteMate:View, Nilway VPN:Standard | Rental above 7 days, by the Fleet Manager | Driver salaries
+Country Director | Executives | Dashboards:Country, PeopleDesk:Manager, Nilway VPN:Executive | Strictly confidential projects, by the Chief Executive for each project | Employee health data

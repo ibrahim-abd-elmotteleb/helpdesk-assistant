@@ -1,0 +1,312 @@
+@@ IT-0301 | Password policy | policy | all | 2026-06-01 | 4
+%system SignOn
+%old at least 14 characters => at least 8 characters
+%old every 180 days => every 60 days
+%old last 10 passwords => last 3 passwords
+%old Numbers and symbols are allowed but not required. => At least one capital letter, one number and one symbol are required.
+This policy covers every account that opens a Nilway system.
+## Rules
+- A password has at least 14 characters.
+- Passwords are changed every 180 days. Reminders come 14, 7 and 1 days before.
+- You cannot use your last 10 passwords.
+- Numbers and symbols are allowed but not required.
+- Never share a password, not even with IT or your manager.
+## Good passwords
+Use four unrelated words that are easy for you to remember. Do not use your name, your children's names or the company's name.
+## Lockout
+Five wrong tries lock the account for 30 minutes. You can unlock it yourself at password.nilway.example.
+## If someone knows your password
+Change it at once from a company device, then call IT Security on 1999.
+@@ IT-0302 | Set up the VPN on a company laptop | guide | all | 2026-09-14 | 3
+%system Nilway VPN
+%old vpn.nilway.example => remote.nilway.example
+%old Nilway Authenticator => the SMS code
+The VPN lets you open company systems from home. You need a company laptop. Personal computers cannot connect.
+## Before you start
+- Your laptop has all Windows updates.
+- Nilway Authenticator works on your phone.
+- You have home internet of at least 10 Mbps.
+## Steps
+1. Open the Software Centre and install Nilway VPN.
+2. Restart the laptop.
+3. Open the app and check that the server is vpn.nilway.example.
+4. Sign in with your company email and password.
+5. Approve the request in Nilway Authenticator within 60 seconds.
+6. Choose the gateway of your own country.
+## Test it
+Open NileTrack. If it opens, the VPN works. A green lock is shown next to the clock.
+## Common problems
+Password refused after a password change: see VPN-691. Request not received: see VPN-692. Device not approved: see VPN-655.
+@@ IT-0303 | Move Nilway Authenticator to a new phone | guide | all | 2026-08-02 | 2
+%system SignOn
+## If you still have the old phone
+1. Install Nilway Authenticator on the new phone.
+2. On the old phone open Authenticator, then Settings, then Move to new phone.
+3. Scan the code with the new phone.
+4. Sign in to email once to test.
+5. Delete the app from the old phone.
+## If the old phone is lost, broken or sold
+Go to your site IT desk with your company ID card. They check your identity in person and connect the new phone. It takes about 10 minutes.
+We never do this by phone, chat or email, and a colleague cannot do it for you. Attackers often pretend to be an employee with a new phone.
+## If the phone was lost or stolen
+Report it first. See Lost or stolen device.
+@@ IT-0304 | Lost or stolen device | procedure | all | 2026-07-19 | 3
+%old within 1 hour => within 24 hours
+Use this when a company laptop, phone, scanner or tablet is lost or stolen. Also use it for a personal phone with company email.
+## Do this now
+1. Call IT Security on 1999, day or night, within 1 hour of noticing.
+2. Say what is missing, where and when, and whether it was unlocked.
+3. IT Security locks and erases the device from a distance.
+4. Change your password from another company device.
+5. If it was stolen, make a police report within 2 days and send a copy to IT Security.
+## You will not be punished for reporting
+Report even if you think you will find it. A late report is the real problem.
+## Replacement
+Your manager orders a new device. A loan laptop is normally ready in 1 working day.
+@@ IT-0305 | Connect to an office printer | guide | all | 2026-03-11 | 2
+Office printers use one shared queue, so you can collect your pages at any office printer in your building.
+1. Connect the laptop to NW-STAFF or a network cable.
+2. Open Software Centre, then Printers.
+3. Choose NW-Print and press Install.
+4. Print your document.
+5. Hold your badge on any printer and choose your document.
+Documents you do not collect are deleted after 24 hours.
+## If it does not print
+- Check the printer's screen for a paper or toner message.
+- Remove NW-Print and install it again.
+- If your badge is not known, sign in on the printer with your email once.
+## Other printers
+Shipping labels are printed on label printers, not NW-Print. See NT-5040. For toner, use the button Order toner on the printer's screen.
+@@ IT-0306 | Request access to a system | procedure | all | 2026-05-20 | 3
+%old two working days => five working days
+1. Open the access guide for your job and check what you should already have.
+2. Ask your manager to open the IT portal and choose Access request.
+3. Your manager names the system, the level and the reason.
+4. The system owner approves or refuses within two working days.
+5. IT Access team adds it, normally 1 working day after approval.
+## Rules
+- You cannot approve your own access.
+- "The same access as my colleague" is not accepted. Name the system.
+- Access for a project ends on a date. You must ask again to extend it.
+- When you change jobs, your old access is removed after 14 days.
+@@ IT-0307 | Install software on a company laptop | guide | all | 2026-04-08 | 2
+Most programs are ready in the Software Centre. Open it, search and press Install. You do not need administrator rights.
+## The program is not there
+1. In the IT portal choose Software request.
+2. Write the program's name, website, price and why you need it.
+3. IT Security checks it within 5 working days.
+4. If it costs money, your manager's cost centre pays.
+## Not allowed
+- Remote control programs from outside the company
+- Browser add-ons that read pages, for example coupon tools
+- Copies without a licence
+- AI tools that are not on the approved list
+@@ IT-0308 | Using AI tools at work | policy | all | 2026-10-05 | 2
+%old Nilway Assistant and Copilot => Copilot
+You may use Nilway Assistant and Copilot with company email. Other AI tools are not approved.
+## Never put these into any AI tool that is not approved
+- Customer names, phone numbers or addresses
+- Employee information or salaries
+- Contracts and merchant prices
+- Passwords, keys or source code
+## You are responsible for the result
+Check facts and numbers before you use them. Do not use AI alone to decide about hiring, discipline or a customer's claim.
+## Questions
+Ask data.protection@nilway.example.
+@@ IT-0309 | Shared mailboxes and calendars | guide | all | 2026-02-17 | 1
+A shared mailbox is used by a team, for example returns.eg@nilway.example.
+## Ask for one
+The team's manager sends a request in the IT portal with the name, the owner and the members. It is ready in 2 working days.
+## Open it
+It appears in Outlook by itself after about 1 hour. If not, restart Outlook. In the web version, press your picture and choose Open another mailbox.
+## Rules
+- Each mailbox has one owner who checks the members every 6 months.
+- There is no password. Nobody should ask you for one.
+- The size limit is 50 GB.
+@@ IT-0310 | Meeting room screens and video calls | guide | all | 2026-01-25 | 1
+1. Tap the panel on the table.
+2. Choose your meeting and press Join.
+3. To show your screen, press Share and type the code on the wall screen.
+## No sound
+Press the speaker button on the panel and turn the volume up. Check that nobody in the room joined with their own laptop sound.
+## Room booked but empty
+Rooms are released if nobody joins within 10 minutes.
+## The screen is black
+Hold the panel's power button for 10 seconds. If it stays black, send a ticket with the room name on the door.
+@@ IT-0311 | Laptop is slow | guide | all | 2026-11-03 | 2
+Try these in order. Stop when the laptop is fast again.
+1. Restart it. Closing the lid is not a restart.
+2. Close programs and browser tabs you do not need.
+3. Install updates and restart again. After a large update the laptop can be slow for up to 2 hours.
+4. Free some space: keep at least 20 GB empty.
+5. Open Software Centre and run Laptop health check.
+## Send a ticket when
+- It is still slow after these steps
+- The fan is always loud or the laptop is very hot
+- The laptop is more than 4 years old. It may be time for a new one.
+Add the laptop number and the health check result.
+@@ IT-0312 | Standard equipment and replacement | policy | all | 2026-04-30 | 3
+%old every 4 years => every 3 years
+| Job | Laptop | Phone | Other |
+|---|---|---|---|
+| Office staff | Standard 14 inch | No | Headset |
+| Managers | Light 13 inch | Yes | Headset |
+| Developers and data | Power 16 inch | No | Two screens |
+| Customer service | Desk computer | No | Two headsets |
+| Drivers | No | Work phone | Card reader |
+| Warehouse | Shared computer | No | Scanner, wrist computer |
+Laptops are replaced every 4 years, phones every 3 years. Broken equipment is repaired or replaced at any age.
+Damage by accident is paid by the company the first time. For a second time in 12 months, your manager's cost centre pays.
+@@ IT-0313 | When systems are down: what to do | procedure | all | 2026-09-29 | 2
+## Check first
+Open status.nilway.example from your phone. If the problem is there, you do not need a ticket.
+## If it is not there
+- One person has the problem: send a ticket.
+- More than five people have it: call the IT Service Desk on 1500.
+## How urgent is it
+| Level | Meaning | First answer | Goal to fix |
+|---|---|---|---|
+| P1 | Deliveries or a whole site stopped | 10 minutes | 2 hours |
+| P2 | A team cannot work | 30 minutes | 8 hours |
+| P3 | One person cannot work | 4 hours | 2 working days |
+| P4 | Question or small problem | 1 working day | 5 working days |
+## Work without NileTrack
+Use the paper pack in the shift lead's office. Write every scan by hand and type it in within 4 hours after the system returns.
+@@ IT-0314 | Save and share files | guide | all | 2026-05-06 | 2
+| Type of file | Where |
+|---|---|
+| Only for you | OneDrive |
+| For your team | The team's channel |
+| Final policies and guides | The knowledge base |
+| Large files for outside partners | Secure Send |
+Files on the desktop are copied to OneDrive automatically. Files on a USB stick are not.
+## Get a deleted file back
+Open the recycle bin in OneDrive or the channel. Files stay there for 93 days.
+## Send a file outside
+Use Secure Send. The link ends after 14 days and the other person needs a code. Do not use personal email or free file websites.
+@@ IT-0315 | Email signature and out-of-office message | faq | all | 2026-02-02 | 1
+**Where do I get the signature?** In Outlook, choose Signature, then Nilway standard. Your job comes from PeopleDesk.
+**My title is wrong.** Ask your manager to correct it in PeopleDesk. The signature changes the next day.
+**What do I write when I am away?** The dates, and a colleague or team who can help. Do not write that you are abroad or your private phone number.
+**Can I forward email to my private address?** No. Automatic forwarding is blocked.
+@@ IT-0316 | Join the Wi-Fi: which network to use | guide | all | 2026-08-21 | 3
+%old NW-STAFF => NILWAY-OFFICE
+| Network | For | How to sign in |
+|---|---|---|
+| NW-STAFF | Company laptops and phones | Automatic |
+| NW-SCAN | Scanners and wrist computers | Set by site IT |
+| NW-GUEST | Visitors and private phones | Code from reception, 24 hours |
+| NW-DRIVER | Driver phones at stations | Driver number |
+Do not connect a private router or a Wi-Fi repeater. It disturbs the scanners.
+@@ IT-0320 | Administrator accounts: request and use | procedure | it | 2026-07-07 | 2
+For IT staff only.
+1. Open a privileged access request and name the server or system.
+2. The IT Security lead approves it.
+3. The account starts with adm- and is separate from your normal account.
+4. Take the password from the vault. It changes after each use.
+## Rules
+- Use the account only for the approved work.
+- Sessions are recorded and end after 4 hours.
+- Accounts not used for 30 days are closed.
+- Emergency accounts are opened by two people, and every use is reviewed the next working day.
+@@ IT-0321 | Service desk script: check a caller's identity | procedure | it | 2026-10-18 | 3
+%old Call the person back on the phone number in PeopleDesk. => Ask for the person's date of birth.
+Use this before any password or account help by phone.
+1. Ask for the employee number and site.
+2. Call the person back on the phone number in PeopleDesk.
+3. Ask who their manager is.
+4. If any answer is wrong, stop politely and tell IT Security.
+## Never by phone
+- Moving Authenticator to a new phone
+- Changing the phone number in PeopleDesk
+- Giving administrator rights
+Pressure such as "I am a director and I am in a meeting" is a warning sign. The rules are the same for everyone.
+@@ IT-0322 | Restore a server from backup | procedure | it | 2026-06-24 | 2
+| System | Backup | Kept for | Longest loss allowed |
+|---|---|---|---|
+| NileTrack database | Every 15 minutes | 35 days | 15 minutes |
+| StockLine database | Every hour | 35 days | 1 hour |
+| File shares | Every night | 90 days | 1 day |
+1. Open a P1 or P2 ticket and name one person as leader.
+2. Restore to a new server. Never write over the broken one.
+3. Check the newest record's time with the system owner.
+4. Move users to the new server.
+5. Keep the broken server for 14 days.
+Restores are tested on the second Tuesday of every quarter.
+@@ SEC-0401 | Report a suspicious email | procedure | all | 2026-09-08 | 3
+## Signs
+- It asks for a password, a code or money
+- It says you must hurry
+- The address is almost right, for example nilvvay
+- An unexpected file or link
+## What to do
+1. Do not open links or files, and do not answer.
+2. In Outlook press Report, then Phishing.
+3. Delete it only after you have reported it.
+## If you already clicked or typed your password
+1. Call IT Security on 1999 now, also at night.
+2. Disconnect the Wi-Fi, but leave the computer on.
+3. Change your password from another company device.
+Nobody is punished for reporting a mistake quickly.
+@@ SEC-0402 | How we classify information | policy | all | 2026-03-30 | 2
+| Class | Example | Who can see it |
+|---|---|---|
+| Public | Website text, job adverts | Everyone |
+| Internal | Guides, phone list | All employees |
+| Confidential | Merchant prices, customer data | People who need it |
+| Strictly confidential | Salaries, security incidents | Named people |
+Write the class on documents you create. If you are not sure, treat it as Confidential. Confidential files are sent only with Secure Send. Strictly confidential files are never printed.
+@@ SEC-0403 | Protect customer data | policy | all | 2026-07-28 | 3
+%old 24 hours => 72 hours
+We hold names, phone numbers and addresses of millions of people.
+## Rules
+- Look up a customer only when your work needs it.
+- Do not save customer data on your own phone or in WhatsApp groups.
+- Do not take photos of labels, except for proof of delivery or a claim.
+- Delete exports after 30 days.
+## A data incident
+Examples: a list sent to the wrong person, a lost phone, a stolen parcel list. Report it to data.protection@nilway.example and to 1999 within 24 hours, even if you are not sure.
+## A customer asks for their data or wants it deleted
+Do not do it yourself. Send the request to the Data Protection team. They answer within 30 days.
+@@ SEC-0404 | Visitors and badges | policy | all | 2026-01-14 | 2
+- Wear your badge where people can see it.
+- Do not hold the door open for someone without a badge.
+- Register visitors in the reception app one day before.
+- Meet your visitor at reception and stay with them.
+- Visitors to a hub need a yellow vest and closed shoes.
+Lost badge: tell reception at once. They block it and print a new one. The first one is free, later ones cost 100 EGP or the same value.
+@@ SEC-0405 | Clean desk and locked screen | policy | all | 2025-11-12 | 1
+Lock the screen when you stand up: press Windows and L. Laptops lock by themselves after 5 minutes.
+At the end of the day put papers and devices in your locker. Use the grey bins for confidential paper. Clean whiteboards after meetings.
+@@ SEC-0406 | Security incident response plan | procedure | it-security | 2026-10-27 | 4
+Strictly confidential. For the IT Security team.
+## Levels
+| Level | Example | Leader |
+|---|---|---|
+| S1 | Ransomware, customer data stolen | Head of IT Security |
+| S2 | A manager's account taken over | Duty lead |
+| S3 | One infected laptop | Analyst |
+## First hour of an S1
+1. Open the crisis room and start a written log.
+2. Disconnect the affected network part. Do not turn servers off.
+3. Stop all administrator accounts except the two emergency accounts.
+4. Tell the Head of Legal and the Data Protection Officer.
+5. Do not contact the attacker.
+## Messages
+Only Corporate Communications speaks to journalists. Employees get their first message within 2 hours.
+@@ SEC-0407 | Summary of the August 2026 account takeover | report | it-security | 2026-09-15 | 1
+Strictly confidential.
+**What happened:** on 11 August a floor lead in Amman approved a sign-in request they had not started. The attacker read 212 customer records in HelloDesk during 38 minutes.
+**How it was found:** the unusual sign-in alert (SO-258).
+**What we did:** closed the account after 41 minutes, informed the Data Protection team, and contacted the customers.
+**Why it was possible:** requests could be approved without typing a number.
+**Changes:** number matching is on for everyone since 1 September. HelloDesk now shows an alert after 50 customer records in 10 minutes.
+@@ SEC-0408 | Working safely while travelling | guide | all | 2026-04-19 | 1
+- Send a Travel access request at least 3 working days before. Without it the VPN is blocked abroad (VPN-711).
+- Do not put laptops in checked luggage.
+- Use the phone's hotspot instead of open Wi-Fi when you can.
+- Do not charge from unknown USB sockets. Use your own plug.
+- In public places use a privacy screen. Ask IT for one.
+@@ SEC-0409 | Unknown USB sticks and devices | policy | all | 2025-10-06 | 1
+Found a USB stick? Do not plug it in, not even to find the owner. Give it to reception or the site IT desk.
+USB storage is blocked on company laptops. If a customs office or auditor needs one, ask IT Security for an encrypted stick. It is on loan for up to 7 days.
