@@ -8,7 +8,7 @@ import asyncpg
 import httpx
 
 from helpdesk.config import get_settings
-from helpdesk.tickets.servicenow import ServiceNowTickets
+from helpdesk.tickets import ServiceNowTickets
 from helpdesk.worker import app as celery_app
 
 logger = logging.getLogger(__name__)

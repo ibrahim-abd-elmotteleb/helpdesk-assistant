@@ -7,8 +7,12 @@ import httpx
 import pytest
 
 from fake_servicenow.main import create_app
-from helpdesk.tickets import NewTicket, TicketRejected, TicketSystemUnavailable
-from helpdesk.tickets.servicenow import ServiceNowTickets
+from helpdesk.tickets import (
+    NewTicket,
+    ServiceNowTickets,
+    TicketRejected,
+    TicketSystemUnavailable,
+)
 
 
 @pytest.fixture
