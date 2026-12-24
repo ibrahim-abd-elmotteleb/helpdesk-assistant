@@ -1,14 +1,35 @@
-"""ServiceNow connector, using its standard Table API."""
+"""Creates tickets in ServiceNow, using its standard Table API."""
 
 from typing import Any, Self
+from uuid import UUID
 
 import httpx
-
-from helpdesk.tickets.base import NewTicket, Ticket, TicketRejected, TicketSystemUnavailable
+from pydantic import BaseModel, Field
 
 INCIDENTS = "/api/now/table/incident"
 FIELDS = "sys_id,number,short_description"
 TEMPORARY_STATUSES = {408, 429, 500, 502, 503, 504}
+
+
+class NewTicket(BaseModel):
+    request_id: UUID = Field(description="Our own ID. Sending it twice must not make two tickets.")
+    title: str = Field(min_length=1, max_length=160)
+    description: str = Field(max_length=4000)
+    notes_for_support: str | None = Field(default=None, description="Hidden from the employee.")
+
+
+class Ticket(BaseModel):
+    id: str
+    number: str
+    title: str
+
+
+class TicketSystemUnavailable(Exception):
+    """Temporary: asleep, busy or unreachable. Trying again later can work."""
+
+
+class TicketRejected(Exception):
+    """Permanent: wrong password, no permission or bad data. Trying again will not help."""
 
 
 class ServiceNowTickets:

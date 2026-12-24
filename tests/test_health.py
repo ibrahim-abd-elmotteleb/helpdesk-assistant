@@ -25,7 +25,3 @@ def test_one_failure_is_reported_without_details(monkeypatch):
     assert response.status_code == 503
     assert response.json()["services"] == {"database": "ok", "search": "failed"}
     assert "hunter2" not in response.text
-
-
-def test_live_does_not_need_other_services():
-    assert TestClient(app).get("/live").status_code == 200

@@ -5,12 +5,6 @@ from helpdesk.health import run_checks
 app = FastAPI(title="Helpdesk assistant")
 
 
-@app.get("/live")
-async def live() -> dict[str, str]:
-    """The app itself is running. Does not look at other services."""
-    return {"status": "ok"}
-
-
 @app.get("/health")
 async def health(response: Response) -> dict:
     """The app and everything it needs is running."""
