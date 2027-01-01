@@ -5,12 +5,10 @@ import re
 from html.parser import HTMLParser
 from pathlib import Path
 
-import pytest
+import docx
+import pypdf
 
-docx = pytest.importorskip("docx", reason="run with: uv run --isolated --group kb pytest")
-pypdf = pytest.importorskip("pypdf")
-
-from kb_builder.articles import RESTRICTED, all_articles  # noqa: E402
+from kb_builder.articles import RESTRICTED, all_articles
 
 ROOT = Path("data/kb")
 MANIFEST = [

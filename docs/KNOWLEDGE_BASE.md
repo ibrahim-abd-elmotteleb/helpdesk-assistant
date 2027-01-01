@@ -1,6 +1,6 @@
 # The knowledge base in numbers
 
-Created by `uv run --isolated --group kb python -m kb_builder.build`. Do not edit this page by hand.
+Created by `uv run --group kb python -m kb_builder.build`. Do not edit this page by hand.
 Everything in it is invented. The HR, legal and safety rules are not real advice.
 
 **369 files, about 44,547 words, 3.3 MB.**

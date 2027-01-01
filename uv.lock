@@ -238,7 +238,10 @@ dependencies = [
     { name = "celery", extra = ["redis"] },
     { name = "fastapi" },
     { name = "httpx" },
+    { name = "pillow" },
     { name = "pydantic-settings" },
+    { name = "pypdf" },
+    { name = "python-docx" },
     { name = "uvicorn" },
 ]
 
@@ -248,9 +251,6 @@ dev = [
     { name = "ruff" },
 ]
 kb = [
-    { name = "pillow" },
-    { name = "pypdf" },
-    { name = "python-docx" },
     { name = "reportlab" },
 ]
 
@@ -260,7 +260,10 @@ requires-dist = [
     { name = "celery", extras = ["redis"], specifier = ">=5.5" },
     { name = "fastapi", specifier = ">=0.115" },
     { name = "httpx", specifier = ">=0.28" },
+    { name = "pillow", specifier = ">=11" },
     { name = "pydantic-settings", specifier = ">=2.7" },
+    { name = "pypdf", specifier = ">=5" },
+    { name = "python-docx", specifier = ">=1.1" },
     { name = "uvicorn", specifier = ">=0.34" },
 ]
 
@@ -269,12 +272,7 @@ dev = [
     { name = "pytest", specifier = ">=8" },
     { name = "ruff", specifier = ">=0.9" },
 ]
-kb = [
-    { name = "pillow", specifier = ">=11" },
-    { name = "pypdf", specifier = ">=5" },
-    { name = "python-docx", specifier = ">=1.1" },
-    { name = "reportlab", specifier = ">=4.2" },
-]
+kb = [{ name = "reportlab", specifier = ">=4.2" }]
 
 [[package]]
 name = "httpcore"

@@ -27,13 +27,19 @@ uv run pytest
 uv run pytest -m stack    # needs Docker running
 ```
 
+Compare every document we read with its original text. This runs in Docker, because it needs Tesseract:
+
+```powershell
+docker run --rm -v "${PWD}:/project" -w /project -e PYTHONPATH=/project/src:/project helpdesk-app python -m evaluation.reading
+```
+
 ## Change the documents
 
 Edit the texts in `kb_builder/content`, then run:
 
 ```powershell
-uv run --isolated --group kb python -m kb_builder.build
-uv run --isolated --group kb pytest
+uv run --group kb python -m kb_builder.build
+uv run pytest
 ```
 
 The [200 test questions](docs/TEST_QUESTIONS.md) are in `data/eval/questions.json`. After a change, run

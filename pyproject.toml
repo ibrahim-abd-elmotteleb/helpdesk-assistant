@@ -9,13 +9,18 @@ dependencies = [
     "celery[redis]>=5.5",
     "fastapi>=0.115",
     "httpx>=0.28",
+    "pillow>=11",
     "pydantic-settings>=2.7",
+    "pypdf>=5",
+    "python-docx>=1.1",
     "uvicorn>=0.34",
 ]
 
 [dependency-groups]
 dev = ["pytest>=8", "ruff>=0.9"]
-kb = ["pillow>=11", "pypdf>=5", "python-docx>=1.1", "reportlab>=4.2"]
+kb = [
+    "reportlab>=4.2",
+]
 
 [build-system]
 requires = ["hatchling"]

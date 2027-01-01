@@ -1,4 +1,4 @@
-"""Creates the whole knowledge base:  uv run --isolated --group kb python -m kb_builder.build"""
+"""Creates the whole knowledge base:  uv run --group kb python -m kb_builder.build"""
 
 import json
 import re
@@ -91,7 +91,7 @@ def write_report(articles: list[Article]) -> None:
     REPORT.write_text(
         f"""# The knowledge base in numbers
 
-Created by `uv run --isolated --group kb python -m kb_builder.build`. Do not edit this page by hand.
+Created by `uv run --group kb python -m kb_builder.build`. Do not edit this page by hand.
 Everything in it is invented. The HR, legal and safety rules are not real advice.
 
 **{len(articles)} files, about {words:,} words, {size:.1f} MB.**
