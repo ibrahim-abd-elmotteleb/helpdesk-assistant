@@ -35,3 +35,6 @@ Edit the texts in `kb_builder/content`, then run:
 uv run --isolated --group kb python -m kb_builder.build
 uv run --isolated --group kb pytest
 ```
+
+The [200 test questions](docs/TEST_QUESTIONS.md) are in `data/eval/questions.json`. After a change, run
+`uv run python -m evaluation.questions`.

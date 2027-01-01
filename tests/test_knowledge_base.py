@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-docx = pytest.importorskip("docx", reason="run with: uv run --group kb pytest")
+docx = pytest.importorskip("docx", reason="run with: uv run --isolated --group kb pytest")
 pypdf = pytest.importorskip("pypdf")
 
 from kb_builder.articles import RESTRICTED, all_articles  # noqa: E402
