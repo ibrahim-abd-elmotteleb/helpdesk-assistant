@@ -21,7 +21,7 @@ Any step can be done by either of us. Before starting, write it here, so we neve
 
 | Person | Working on | Leave alone for now |
 |---|---|---|
-| Ibrahim | Checking Part 0 and Part 1, then Part 2 | Parts 0, 1 and 2 |
+| Ibrahim | 2.2, and the checks of Parts 0 and 1 | Parts 0, 1 and 2 |
 | Partner | Nothing yet, waiting for Ibrahim | |
 
 **Handing over:** finish or clearly describe the current step, upload it, and update this table.
@@ -49,7 +49,8 @@ Parts 2 and 3 can be done at the same time. The other parts go in order.
 | D4 | Python with FastAPI, PostgreSQL and Redis | **Decided:** keep them. Common, free, and already tested here. Weak points are in the explanation file | 0.2 |
 | D5 | Where search data is stored | **Decided:** inside PostgreSQL (pgvector) instead of Qdrant. One less service to run, and permissions stay next to the documents. Weak point: simpler exact-word search, measured in 2.4. Qdrant stays, empty, until 2.3 | 2.3 |
 | D6 | The targets in Part 4 | **Decided:** the numbers in step 4.1 | 0.3 |
-| D7 | How documents are split into pieces | Open | 2.2 |
+| D7 | How documents are split into pieces | **Decided:** a short document stays whole. A long one is cut at chapters and headings, at about 300 words, never inside steps or tables. Each piece keeps its title. Reason: 362 of 369 documents have at most 156 words. Weak point: 300 is a first guess, tested in 2.3 | 2.2 |
+| D14 | How files are read, also scanned ones | **Decided:** small tools: pypdf, python-docx, and Tesseract for scans. Light and offline. Docling needs 2.5 to 6 GB of memory. Weak point: pages with two columns, very complicated tables and bad scans | 2.2 |
 | D8 | Which embedding models to compare, then which one wins | Open | 2.3 |
 | D9 | Search by meaning, exact words, or both. Re-order the results or not | Open | 2.4 |
 | D10 | Which AI writes the answers | Open | 2.6 |
@@ -87,8 +88,10 @@ Parts 2 and 3 can be done at the same time. The other parts go in order.
 - [?] **2.1 200 test questions with the correct answer and document.** 100 stay aside and are used only in Part 4.
   Check: read [TEST_QUESTIONS.md](TEST_QUESTIONS.md) and correct what is wrong or sounds unnatural.
   Weak points: Claude wrote both the documents and the questions, and the final 100 are public. Ibrahim's secret test (4.2) is the fairer one.
-- [ ] **2.2 Read the documents and split them into pieces.**
-  Check: open 10 pieces from web, PDF, Word and scanned files. Steps stay together and no text is missing.
+- [?] **2.2 Read the documents and split them into pieces.**
+  Check: read the 10 pieces in [READING_REPORT.md](READING_REPORT.md), from web, PDF, Word and scanned files. Steps stay together and no text is missing.
+  Result: 369 files became 497 pieces. Nothing is lost in 361 files. The 8 scans have 2 mistakes, both a missing space.
+  Weak point: our files are clean and made by one program. The secret test (4.2) will show how it does on others.
 - [ ] **2.3 Compare 3 embedding models.** These turn text into numbers, so search can find the same meaning.
   First, replace Qdrant with PostgreSQL (D5).
   Check: a table shows, for each model, how often the right document is in the first 5 results, the speed and the memory. The best one wins.

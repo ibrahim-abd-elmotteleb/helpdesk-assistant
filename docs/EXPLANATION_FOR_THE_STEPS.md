@@ -141,9 +141,26 @@ The AI shouldn't read 369 documents for every question, so we cut them into piec
 - **Too small:** step 3 of a repair gets lost from steps 1 and 2.
 - **Too big:** the piece talks about many things, and the search gets confused.
 
-Scanned pages are pictures, so a program must first read the letters. This is called **OCR**, and it makes mistakes. We measure how many.
+Scanned pages are pictures, so a program must first read the letters. This is called **OCR**, and it can make mistakes.
 
-*Still open: how we split (D7).*
+**What we chose (D7):** a short document stays in one piece. Only long ones, such as the handbooks, are cut: at chapters and headings, at about 300 words, never inside steps or tables. Each piece keeps its title.
+
+**Why not at every heading?** We measured it: half of the pieces would have 15 words or fewer.
+
+**How we read the files (D14):** code in `src/helpdesk/reader.py`.
+
+| File | Tool | What needed care |
+|---|---|---|
+| Web page | Python itself | Leave out menus, footers and hidden comments. One of our pages hides an order for the AI in such a comment |
+| Word | python-docx | Keep text and tables in the right order |
+| PDF | pypdf | A PDF only knows where letters are on the page. We rebuild the headings and table rows from their position and size |
+| Scanned page | Tesseract | It is a picture, so the letters must be recognised |
+
+**Result:** we compared every file with its original text. Web, Word and PDF files: nothing lost, and all 582 table rows are right. Scans: 2 mistakes in 8 pages, such as `14:00to`. The numbers and ten example pieces are in [READING_REPORT.md](READING_REPORT.md).
+
+**Why not Docling?** It is stronger with difficult tables, but it needs 2.5 to 6 GB of memory. Our tables are simple.
+
+**Weak points:** pages with two columns, very complicated tables, bad photos and handwriting. Our test files are clean and made by one program, so real files will be harder.
 
 ### 2.3 Embedding
 An **embedding** model turns text into a list of numbers. Texts with a similar meaning get similar numbers.
